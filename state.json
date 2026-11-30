@@ -1,56 +1,56 @@
 {
-  "last_bar_time": 1796001540,
+  "last_bar_time": 1796032980,
   "open_trade": null,
   "tiers": {
     "100": {
-      "balance": 122.0973133496019,
+      "balance": 119.66757681394483,
       "peak": 135.0868391418392,
       "max_dd_pct": -19.26818875777784,
-      "trades": 194,
+      "trades": 196,
       "wins": 72,
-      "losses": 122
+      "losses": 124
     },
     "1000": {
-      "balance": 1220.9731334960188,
+      "balance": 1196.675768139448,
       "peak": 1350.8683914183914,
       "max_dd_pct": -19.268188757777843,
-      "trades": 194,
+      "trades": 196,
       "wins": 72,
-      "losses": 122
+      "losses": 124
     },
     "10000": {
-      "balance": 12209.731334960197,
+      "balance": 11966.757681394489,
       "peak": 13508.683914183925,
       "max_dd_pct": -19.268188757777853,
-      "trades": 194,
+      "trades": 196,
       "wins": 72,
-      "losses": 122
+      "losses": 124
     }
   },
-  "alerts_total": 99,
-  "alerts_followed": 57,
-  "alerts_not_followed": 40,
-  "trades_total": 194,
+  "alerts_total": 103,
+  "alerts_followed": 59,
+  "alerts_not_followed": 43,
+  "trades_total": 196,
   "trades_wins": 72,
-  "trades_losses": 122,
-  "sum_R": 21.99999999999547,
-  "trades_with_alert": 57,
+  "trades_losses": 124,
+  "sum_R": 19.99999999999547,
+  "trades_with_alert": 59,
   "wins_with_alert": 25,
   "trades_without_alert": 137,
   "wins_without_alert": 47,
   "day": "2026-11-30",
-  "trades_today": 0,
-  "session": 124722,
-  "range_high": 3686.9,
-  "range_low": 3670.7,
-  "day_atr": 9.55000000000002,
-  "session_ema": 3630.586368721881,
+  "trades_today": 2,
+  "session": 124724,
+  "range_high": 3651.0,
+  "range_low": 3642.5,
+  "day_atr": 8.200000000000045,
+  "session_ema": 3633.8259211390337,
   "range_ok": true,
-  "alerted_up": true,
+  "alerted_up": false,
   "alerted_dn": true,
   "closes_before": [
-    3678.0,
-    3678.7,
-    3677.4
+    3640.2,
+    3639.5,
+    3639.8
   ]
 }
