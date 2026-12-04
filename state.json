@@ -1,56 +1,52 @@
 {
-  "last_bar_time": 1796302380,
+  "last_bar_time": 1796371980,
   "open_trade": null,
   "tiers": {
     "100": {
-      "balance": 114.88369551275775,
+      "balance": 114.84946017149495,
       "peak": 135.0868391418392,
       "max_dd_pct": -19.26818875777784,
-      "trades": 206,
-      "wins": 74,
-      "losses": 132
+      "trades": 209,
+      "wins": 75,
+      "losses": 134
     },
     "1000": {
-      "balance": 1148.8369551275773,
+      "balance": 1148.4946017149493,
       "peak": 1350.8683914183914,
       "max_dd_pct": -19.268188757777843,
-      "trades": 206,
-      "wins": 74,
-      "losses": 132
+      "trades": 209,
+      "wins": 75,
+      "losses": 134
     },
     "10000": {
-      "balance": 11488.36955127578,
+      "balance": 11484.946017149501,
       "peak": 13508.683914183925,
       "max_dd_pct": -19.268188757777853,
-      "trades": 206,
-      "wins": 74,
-      "losses": 132
+      "trades": 209,
+      "wins": 75,
+      "losses": 134
     }
   },
-  "alerts_total": 109,
-  "alerts_followed": 65,
-  "alerts_not_followed": 44,
-  "trades_total": 206,
-  "trades_wins": 74,
-  "trades_losses": 132,
+  "alerts_total": 111,
+  "alerts_followed": 66,
+  "alerts_not_followed": 45,
+  "trades_total": 209,
+  "trades_wins": 75,
+  "trades_losses": 134,
   "sum_R": 15.99999999999547,
-  "trades_with_alert": 65,
-  "wins_with_alert": 26,
-  "trades_without_alert": 141,
+  "trades_with_alert": 66,
+  "wins_with_alert": 27,
+  "trades_without_alert": 143,
   "wins_without_alert": 48,
-  "day": "2026-12-03",
+  "day": "2026-12-04",
   "trades_today": 3,
-  "session": 124743,
-  "range_high": 3729.0,
-  "range_low": 3712.1,
-  "day_atr": 14.373571428571397,
-  "session_ema": 3637.198612244856,
-  "range_ok": true,
+  "session": 124748,
+  "range_high": 3627.0,
+  "range_low": 3612.1,
+  "day_atr": null,
+  "session_ema": null,
+  "range_ok": false,
   "alerted_up": false,
   "alerted_dn": false,
-  "closes_before": [
-    3744.8,
-    3742.44,
-    3746.0
-  ]
+  "closes_before": []
 }
