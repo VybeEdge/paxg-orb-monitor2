@@ -1,56 +1,56 @@
 {
-  "last_bar_time": 1796509860,
+  "last_bar_time": 1796527560,
   "open_trade": null,
   "tiers": {
     "100": {
-      "balance": 111.43831635494139,
+      "balance": 108.12848692088326,
       "peak": 135.0868391418392,
-      "max_dd_pct": -19.26818875777784,
-      "trades": 212,
+      "max_dd_pct": -19.95631283714475,
+      "trades": 215,
       "wins": 75,
-      "losses": 137
+      "losses": 140
     },
     "1000": {
-      "balance": 1114.3831635494137,
+      "balance": 1081.2848692088326,
       "peak": 1350.8683914183914,
-      "max_dd_pct": -19.268188757777843,
-      "trades": 212,
+      "max_dd_pct": -19.956312837144722,
+      "trades": 215,
       "wins": 75,
-      "losses": 137
+      "losses": 140
     },
     "10000": {
-      "balance": 11143.831635494143,
+      "balance": 10812.848692088333,
       "peak": 13508.683914183925,
-      "max_dd_pct": -19.268188757777853,
-      "trades": 212,
+      "max_dd_pct": -19.956312837144726,
+      "trades": 215,
       "wins": 75,
-      "losses": 137
+      "losses": 140
     }
   },
-  "alerts_total": 115,
+  "alerts_total": 116,
   "alerts_followed": 67,
   "alerts_not_followed": 48,
-  "trades_total": 212,
+  "trades_total": 215,
   "trades_wins": 75,
-  "trades_losses": 137,
-  "sum_R": 12.99999999999547,
+  "trades_losses": 140,
+  "sum_R": 9.99999999999547,
   "trades_with_alert": 67,
   "wins_with_alert": 27,
-  "trades_without_alert": 145,
+  "trades_without_alert": 148,
   "wins_without_alert": 48,
-  "day": "2026-12-05",
+  "day": "2026-12-06",
   "trades_today": 3,
-  "session": 124757,
-  "range_high": 3750.3,
-  "range_low": 3749.7,
-  "day_atr": 1.750000000000065,
-  "session_ema": 3699.240663389048,
+  "session": 124758,
+  "range_high": 3752.6,
+  "range_low": 3751.5,
+  "day_atr": 1.171428571428578,
+  "session_ema": 3703.316145112365,
   "range_ok": true,
   "alerted_up": false,
-  "alerted_dn": false,
+  "alerted_dn": true,
   "closes_before": [
-    3753.3,
-    3753.3,
-    3753.3
+    3754.0,
+    3753.9,
+    3753.9
   ]
 }
