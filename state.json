@@ -1,5 +1,5 @@
 {
-  "last_bar_time": 1796560020,
+  "last_bar_time": 1796590200,
   "open_trade": null,
   "tiers": {
     "100": {
@@ -40,17 +40,17 @@
   "wins_without_alert": 48,
   "day": "2026-12-06",
   "trades_today": 3,
-  "session": 124761,
-  "range_high": 3756.1,
-  "range_low": 3755.4,
-  "day_atr": 1.4785714285714155,
-  "session_ema": 3714.2939083134584,
+  "session": 124763,
+  "range_high": 3774.8,
+  "range_low": 3770.0,
+  "day_atr": 2.5800000000000574,
+  "session_ema": 3721.896164684812,
   "range_ok": true,
   "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3755.6,
-    3755.7,
-    3755.7
+    3768.4,
+    3771.1,
+    3772.3
   ]
 }
