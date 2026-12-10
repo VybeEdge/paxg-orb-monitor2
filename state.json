@@ -1,56 +1,56 @@
 {
-  "last_bar_time": 1796854800,
+  "last_bar_time": 1796898780,
   "open_trade": null,
   "tiers": {
     "100": {
-      "balance": 104.85444153810448,
+      "balance": 101.74015976998125,
       "peak": 135.0868391418392,
-      "max_dd_pct": -23.879249950816295,
-      "trades": 224,
+      "max_dd_pct": -24.68536504643833,
+      "trades": 227,
       "wins": 77,
-      "losses": 147
+      "losses": 150
     },
     "1000": {
-      "balance": 1048.5444153810445,
+      "balance": 1017.4015976998121,
       "peak": 1350.8683914183914,
-      "max_dd_pct": -23.879249950816284,
-      "trades": 224,
+      "max_dd_pct": -24.685365046438328,
+      "trades": 227,
       "wins": 77,
-      "losses": 147
+      "losses": 150
     },
     "10000": {
-      "balance": 10485.444153810453,
+      "balance": 10174.01597699813,
       "peak": 13508.683914183925,
-      "max_dd_pct": -23.879249950816277,
-      "trades": 224,
+      "max_dd_pct": -24.685365046438328,
+      "trades": 227,
       "wins": 77,
-      "losses": 147
+      "losses": 150
     }
   },
-  "alerts_total": 122,
-  "alerts_followed": 71,
-  "alerts_not_followed": 51,
-  "trades_total": 224,
+  "alerts_total": 125,
+  "alerts_followed": 73,
+  "alerts_not_followed": 52,
+  "trades_total": 227,
   "trades_wins": 77,
-  "trades_losses": 147,
-  "sum_R": 6.99999999999547,
-  "trades_with_alert": 71,
+  "trades_losses": 150,
+  "sum_R": 3.9999999999954703,
+  "trades_with_alert": 73,
   "wins_with_alert": 27,
-  "trades_without_alert": 153,
+  "trades_without_alert": 154,
   "wins_without_alert": 50,
-  "day": "2026-12-09",
+  "day": "2026-12-10",
   "trades_today": 3,
-  "session": 124781,
-  "range_high": 3781.9,
-  "range_low": 3751.1,
-  "day_atr": 18.921428571428578,
-  "session_ema": 3744.6251395104987,
+  "session": 124784,
+  "range_high": 3745.0,
+  "range_low": 3733.0,
+  "day_atr": 9.135714285714357,
+  "session_ema": 3749.3349816706555,
   "range_ok": true,
   "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3806.4,
-    3806.2,
-    3805.9
+    3747.2,
+    3748.8,
+    3749.9
   ]
 }
