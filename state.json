@@ -1,56 +1,54 @@
 {
-  "last_bar_time": 1797128280,
+  "last_bar_time": 1797178500,
   "open_trade": null,
   "tiers": {
     "100": {
-      "balance": 98.68895720881955,
+      "balance": 95.75779649076038,
       "peak": 135.0868391418392,
-      "max_dd_pct": -28.376531547312105,
-      "trades": 233,
+      "max_dd_pct": -29.113896587500943,
+      "trades": 236,
       "wins": 78,
-      "losses": 155
+      "losses": 158
     },
     "1000": {
-      "balance": 986.889572088195,
+      "balance": 957.5779649076035,
       "peak": 1350.8683914183914,
-      "max_dd_pct": -28.376531547312112,
-      "trades": 233,
+      "max_dd_pct": -29.113896587500943,
+      "trades": 236,
       "wins": 78,
-      "losses": 155
+      "losses": 158
     },
     "10000": {
-      "balance": 9868.895720881961,
+      "balance": 9575.779649076045,
       "peak": 13508.683914183925,
-      "max_dd_pct": -28.376531547312084,
-      "trades": 233,
+      "max_dd_pct": -29.113896587500925,
+      "trades": 236,
       "wins": 78,
-      "losses": 155
+      "losses": 158
     }
   },
-  "alerts_total": 128,
+  "alerts_total": 130,
   "alerts_followed": 74,
-  "alerts_not_followed": 54,
-  "trades_total": 233,
+  "alerts_not_followed": 56,
+  "trades_total": 236,
   "trades_wins": 78,
-  "trades_losses": 155,
-  "sum_R": 0.999999999996855,
+  "trades_losses": 158,
+  "sum_R": -2.000000000003145,
   "trades_with_alert": 74,
   "wins_with_alert": 27,
-  "trades_without_alert": 159,
+  "trades_without_alert": 162,
   "wins_without_alert": 51,
   "day": "2026-12-13",
-  "trades_today": 0,
-  "session": 124800,
-  "range_high": 3703.9,
-  "range_low": 3702.6,
-  "day_atr": 0.5857142857142728,
-  "session_ema": 3713.0848246338896,
-  "range_ok": false,
+  "trades_today": 3,
+  "session": 124804,
+  "range_high": 3706.8,
+  "range_low": 3706.5,
+  "day_atr": 0.5357142857143182,
+  "session_ema": 3711.378022566625,
+  "range_ok": true,
   "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3706.7,
-    3706.7,
-    3706.7
+    3706.5
   ]
 }
