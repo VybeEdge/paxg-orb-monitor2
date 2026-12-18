@@ -1,56 +1,56 @@
 {
-  "last_bar_time": 1797547920,
+  "last_bar_time": 1797558900,
   "open_trade": null,
   "tiers": {
     "100": {
-      "balance": 92.83065408545825,
+      "balance": 92.80299055054068,
       "peak": 135.0868391418392,
-      "max_dd_pct": -31.280756382205798,
-      "trades": 248,
-      "wins": 81,
-      "losses": 167
+      "max_dd_pct": -31.967948818383736,
+      "trades": 251,
+      "wins": 82,
+      "losses": 169
     },
     "1000": {
-      "balance": 928.306540854582,
+      "balance": 928.0299055054063,
       "peak": 1350.8683914183914,
-      "max_dd_pct": -31.28075638220581,
-      "trades": 248,
-      "wins": 81,
-      "losses": 167
+      "max_dd_pct": -31.96794881838375,
+      "trades": 251,
+      "wins": 82,
+      "losses": 169
     },
     "10000": {
-      "balance": 9283.065408545835,
+      "balance": 9280.299055054078,
       "peak": 13508.683914183925,
-      "max_dd_pct": -31.280756382205748,
-      "trades": 248,
-      "wins": 81,
-      "losses": 167
+      "max_dd_pct": -31.967948818383697,
+      "trades": 251,
+      "wins": 82,
+      "losses": 169
     }
   },
-  "alerts_total": 143,
-  "alerts_followed": 82,
+  "alerts_total": 145,
+  "alerts_followed": 83,
   "alerts_not_followed": 61,
-  "trades_total": 248,
-  "trades_wins": 81,
-  "trades_losses": 167,
-  "sum_R": -5.000000000003071,
-  "trades_with_alert": 82,
-  "wins_with_alert": 29,
-  "trades_without_alert": 166,
+  "trades_total": 251,
+  "trades_wins": 82,
+  "trades_losses": 169,
+  "sum_R": -5.000000000003193,
+  "trades_with_alert": 83,
+  "wins_with_alert": 30,
+  "trades_without_alert": 168,
   "wins_without_alert": 52,
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "trades_today": 3,
-  "session": 124829,
-  "range_high": 3697.14,
-  "range_low": 3689.2,
-  "day_atr": 7.652857142857166,
-  "session_ema": 3669.9003758927133,
+  "session": 124830,
+  "range_high": 3675.4,
+  "range_low": 3669.4,
+  "day_atr": 4.985714285714201,
+  "session_ema": 3670.50403422583,
   "range_ok": true,
   "alerted_up": false,
-  "alerted_dn": false,
+  "alerted_dn": true,
   "closes_before": [
-    3680.0,
-    3680.1,
-    3680.1
+    3688.8,
+    3687.5,
+    3686.5
   ]
 }
