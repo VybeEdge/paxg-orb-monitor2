@@ -1,10 +1,10 @@
 # PAXGUSD ORB - live forward-test summary
-Last updated: 2026-12-18 01:56:21 UTC
+Last updated: 2026-12-18 07:56:40 UTC
 **Provisional settings copied from COMEX-gold backtest - not yet separately validated on PAXGUSD. Paper trading only, no real money involved. Checked on a schedule (see workflow) - notification lag applies.**
 ## Early-warning indicator accuracy
 - Alerts fired: 145
-- Resolved so far: 144 (followed by real breakout: 83, not followed: 61)
-- Follow-through rate: 57.6%
+- Resolved so far: 145 (followed by real breakout: 83, not followed: 62)
+- Follow-through rate: 57.2%
 
 ## Trades (paper)
 - Total: 251  |  Wins: 82  |  Losses: 169
