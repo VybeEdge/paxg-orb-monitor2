@@ -1,56 +1,56 @@
 {
-  "last_bar_time": 1797645420,
+  "last_bar_time": 1797666120,
   "open_trade": null,
   "tiers": {
     "100": {
-      "balance": 92.80299055054068,
+      "balance": 92.7753352593562,
       "peak": 135.0868391418392,
-      "max_dd_pct": -31.967948818383736,
-      "trades": 251,
-      "wins": 82,
-      "losses": 169
+      "max_dd_pct": -32.668340145939574,
+      "trades": 254,
+      "wins": 83,
+      "losses": 171
     },
     "1000": {
-      "balance": 928.0299055054063,
+      "balance": 927.7533525935614,
       "peak": 1350.8683914183914,
-      "max_dd_pct": -31.96794881838375,
-      "trades": 251,
-      "wins": 82,
-      "losses": 169
+      "max_dd_pct": -32.668340145939595,
+      "trades": 254,
+      "wins": 83,
+      "losses": 171
     },
     "10000": {
-      "balance": 9280.299055054078,
+      "balance": 9277.53352593563,
       "peak": 13508.683914183925,
-      "max_dd_pct": -31.967948818383697,
-      "trades": 251,
-      "wins": 82,
-      "losses": 169
+      "max_dd_pct": -32.66834014593953,
+      "trades": 254,
+      "wins": 83,
+      "losses": 171
     }
   },
   "alerts_total": 145,
   "alerts_followed": 83,
   "alerts_not_followed": 62,
-  "trades_total": 251,
-  "trades_wins": 82,
-  "trades_losses": 169,
-  "sum_R": -5.000000000003193,
+  "trades_total": 254,
+  "trades_wins": 83,
+  "trades_losses": 171,
+  "sum_R": -5.000000000003654,
   "trades_with_alert": 83,
   "wins_with_alert": 30,
-  "trades_without_alert": 168,
-  "wins_without_alert": 52,
+  "trades_without_alert": 171,
+  "wins_without_alert": 53,
   "day": "2026-12-19",
-  "trades_today": 0,
-  "session": 124836,
-  "range_high": 3633.4,
-  "range_low": 3632.2,
-  "day_atr": 2.650000000000026,
-  "session_ema": 3658.1601489983436,
+  "trades_today": 3,
+  "session": 124837,
+  "range_high": 3637.8,
+  "range_low": 3636.3,
+  "day_atr": 1.3142857142856883,
+  "session_ema": 3656.453340521664,
   "range_ok": true,
   "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3635.7,
-    3635.6,
-    3635.8
+    3634.96,
+    3634.96,
+    3635.0
   ]
 }
