@@ -1,63 +1,56 @@
 {
-  "last_bar_time": 1797838440,
-  "open_trade": {
-    "side": -1,
-    "entry": 3628.9,
-    "sl": 3634.590892857143,
-    "tp": 3617.5182142857143,
-    "entry_time": "2026-12-21T07:03:00Z",
-    "had_alert": true
-  },
+  "last_bar_time": 1797873000,
+  "open_trade": null,
   "tiers": {
     "100": {
-      "balance": 94.60264197364226,
+      "balance": 95.52974786498395,
       "peak": 135.0868391418392,
       "max_dd_pct": -32.668340145939574,
-      "trades": 258,
-      "wins": 85,
-      "losses": 173
+      "trades": 260,
+      "wins": 86,
+      "losses": 174
     },
     "1000": {
-      "balance": 946.0264197364221,
+      "balance": 955.297478649839,
       "peak": 1350.8683914183914,
       "max_dd_pct": -32.668340145939595,
-      "trades": 258,
-      "wins": 85,
-      "losses": 173
+      "trades": 260,
+      "wins": 86,
+      "losses": 174
     },
     "10000": {
-      "balance": 9460.264197364238,
+      "balance": 9552.97478649841,
       "peak": 13508.683914183925,
       "max_dd_pct": -32.66834014593953,
-      "trades": 258,
-      "wins": 85,
-      "losses": 173
+      "trades": 260,
+      "wins": 86,
+      "losses": 174
     }
   },
   "alerts_total": 148,
   "alerts_followed": 85,
-  "alerts_not_followed": 62,
-  "trades_total": 258,
-  "trades_wins": 85,
-  "trades_losses": 173,
-  "sum_R": -2.9999999999989377,
-  "trades_with_alert": 84,
-  "wins_with_alert": 30,
-  "trades_without_alert": 174,
+  "alerts_not_followed": 63,
+  "trades_total": 260,
+  "trades_wins": 86,
+  "trades_losses": 174,
+  "sum_R": -1.9999999999989377,
+  "trades_with_alert": 85,
+  "wins_with_alert": 31,
+  "trades_without_alert": 175,
   "wins_without_alert": 55,
   "day": "2026-12-21",
-  "trades_today": 2,
-  "session": 124849,
-  "range_high": 3636.0,
-  "range_low": 3629.0,
-  "day_atr": 7.587857142857144,
-  "session_ema": 3643.585899501557,
+  "trades_today": 3,
+  "session": 124852,
+  "range_high": 3612.3,
+  "range_low": 3606.2,
+  "day_atr": 8.521428571428617,
+  "session_ema": 3638.125734586425,
   "range_ok": true,
-  "alerted_up": true,
+  "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3629.2,
-    3629.1,
-    3630.8
+    3604.0,
+    3600.8,
+    3602.1
   ]
 }
