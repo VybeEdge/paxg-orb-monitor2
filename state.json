@@ -1,56 +1,56 @@
 {
-  "last_bar_time": 1798063920,
+  "last_bar_time": 1798080060,
   "open_trade": null,
   "tiers": {
     "100": {
-      "balance": 98.36593639500379,
+      "balance": 98.33662334595795,
       "peak": 135.0868391418392,
       "max_dd_pct": -32.668340145939574,
-      "trades": 266,
-      "wins": 89,
-      "losses": 177
+      "trades": 269,
+      "wins": 90,
+      "losses": 179
     },
     "1000": {
-      "balance": 983.6593639500375,
+      "balance": 983.3662334595789,
       "peak": 1350.8683914183914,
       "max_dd_pct": -32.668340145939595,
-      "trades": 266,
-      "wins": 89,
-      "losses": 177
+      "trades": 269,
+      "wins": 90,
+      "losses": 179
     },
     "10000": {
-      "balance": 9836.593639500396,
+      "balance": 9833.66233459581,
       "peak": 13508.683914183925,
       "max_dd_pct": -32.66834014593953,
-      "trades": 266,
-      "wins": 89,
-      "losses": 177
+      "trades": 269,
+      "wins": 90,
+      "losses": 179
     }
   },
-  "alerts_total": 152,
-  "alerts_followed": 88,
+  "alerts_total": 153,
+  "alerts_followed": 89,
   "alerts_not_followed": 64,
-  "trades_total": 266,
-  "trades_wins": 89,
-  "trades_losses": 177,
-  "sum_R": 1.0000000000010623,
-  "trades_with_alert": 88,
-  "wins_with_alert": 32,
-  "trades_without_alert": 178,
+  "trades_total": 269,
+  "trades_wins": 90,
+  "trades_losses": 179,
+  "sum_R": 1.0000000000009153,
+  "trades_with_alert": 89,
+  "wins_with_alert": 33,
+  "trades_without_alert": 180,
   "wins_without_alert": 57,
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "trades_today": 3,
-  "session": 124865,
-  "range_high": 3593.7,
-  "range_low": 3588.4,
-  "day_atr": 5.135714285714357,
-  "session_ema": 3602.7262459872063,
+  "session": 124866,
+  "range_high": 3600.3,
+  "range_low": 3595.3,
+  "day_atr": 4.127857142857173,
+  "session_ema": 3602.3635126392755,
   "range_ok": true,
   "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3603.5,
-    3603.5,
-    3603.0
+    3602.0,
+    3604.3,
+    3603.7
   ]
 }
