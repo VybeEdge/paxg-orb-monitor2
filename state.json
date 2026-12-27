@@ -1,5 +1,5 @@
 {
-  "last_bar_time": 1798401720,
+  "last_bar_time": 1798414980,
   "open_trade": null,
   "tiers": {
     "100": {
@@ -42,11 +42,15 @@
   "trades_today": 3,
   "session": 124889,
   "range_high": 3630.1,
-  "range_low": 3629.4,
-  "day_atr": null,
-  "session_ema": null,
-  "range_ok": false,
+  "range_low": 3626.6,
+  "day_atr": 2.1642857142856946,
+  "session_ema": 3614.376134679921,
+  "range_ok": true,
   "alerted_up": false,
   "alerted_dn": false,
-  "closes_before": []
+  "closes_before": [
+    3600.2,
+    3602.4,
+    3602.2
+  ]
 }
