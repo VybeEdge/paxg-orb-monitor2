@@ -1,56 +1,56 @@
 {
-  "last_bar_time": 1798497480,
+  "last_bar_time": 1798518240,
   "open_trade": null,
   "tiers": {
     "100": {
-      "balance": 102.2179855587864,
+      "balance": 102.18752459908987,
       "peak": 135.0868391418392,
       "max_dd_pct": -32.668340145939574,
-      "trades": 280,
-      "wins": 95,
-      "losses": 185
+      "trades": 283,
+      "wins": 96,
+      "losses": 187
     },
     "1000": {
-      "balance": 1022.179855587863,
+      "balance": 1021.875245990898,
       "peak": 1350.8683914183914,
       "max_dd_pct": -32.668340145939595,
-      "trades": 280,
-      "wins": 95,
-      "losses": 185
+      "trades": 283,
+      "wins": 96,
+      "losses": 187
     },
     "10000": {
-      "balance": 10221.798555878651,
+      "balance": 10218.752459909,
       "peak": 13508.683914183925,
       "max_dd_pct": -32.66834014593953,
-      "trades": 280,
-      "wins": 95,
-      "losses": 185
+      "trades": 283,
+      "wins": 96,
+      "losses": 187
     }
   },
-  "alerts_total": 158,
-  "alerts_followed": 93,
-  "alerts_not_followed": 65,
-  "trades_total": 280,
-  "trades_wins": 95,
-  "trades_losses": 185,
+  "alerts_total": 160,
+  "alerts_followed": 94,
+  "alerts_not_followed": 66,
+  "trades_total": 283,
+  "trades_wins": 96,
+  "trades_losses": 187,
   "sum_R": 5.000000000000772,
-  "trades_with_alert": 93,
-  "wins_with_alert": 34,
-  "trades_without_alert": 187,
+  "trades_with_alert": 94,
+  "wins_with_alert": 35,
+  "trades_without_alert": 189,
   "wins_without_alert": 61,
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "trades_today": 3,
-  "session": 124895,
-  "range_high": 3573.6,
-  "range_low": 3569.2,
-  "day_atr": 3.63571428571426,
-  "session_ema": 3601.9345977870576,
+  "session": 124897,
+  "range_high": 3596.2,
+  "range_low": 3589.0,
+  "day_atr": 7.2714285714286815,
+  "session_ema": 3599.4558598669164,
   "range_ok": true,
   "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3574.9,
-    3574.8,
-    3574.8
+    3591.2,
+    3592.21,
+    3592.5
   ]
 }
