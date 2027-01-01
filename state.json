@@ -1,63 +1,56 @@
 {
-  "last_bar_time": 1798775820,
-  "open_trade": {
-    "side": -1,
-    "entry": 3556.3,
-    "sl": 3557.5214285714287,
-    "tp": 3553.857142857143,
-    "entry_time": "2027-01-01T01:46:00Z",
-    "had_alert": false
-  },
+  "last_bar_time": 1798806780,
+  "open_trade": null,
   "tiers": {
     "100": {
-      "balance": 102.12662990909018,
+      "balance": 101.10536360999929,
       "peak": 135.0868391418392,
       "max_dd_pct": -32.668340145939574,
-      "trades": 289,
+      "trades": 290,
       "wins": 98,
-      "losses": 191
+      "losses": 192
     },
     "1000": {
-      "balance": 1021.2662990909012,
+      "balance": 1011.0536360999921,
       "peak": 1350.8683914183914,
       "max_dd_pct": -32.668340145939595,
-      "trades": 289,
+      "trades": 290,
       "wins": 98,
-      "losses": 191
+      "losses": 192
     },
     "10000": {
-      "balance": 10212.662990909032,
+      "balance": 10110.53636099994,
       "peak": 13508.683914183925,
       "max_dd_pct": -32.66834014593953,
-      "trades": 289,
+      "trades": 290,
       "wins": 98,
-      "losses": 191
+      "losses": 192
     }
   },
   "alerts_total": 163,
   "alerts_followed": 96,
   "alerts_not_followed": 67,
-  "trades_total": 289,
+  "trades_total": 290,
   "trades_wins": 98,
-  "trades_losses": 191,
-  "sum_R": 5.000000000001204,
+  "trades_losses": 192,
+  "sum_R": 4.000000000001204,
   "trades_with_alert": 96,
   "wins_with_alert": 36,
-  "trades_without_alert": 193,
+  "trades_without_alert": 194,
   "wins_without_alert": 62,
   "day": "2027-01-01",
   "trades_today": 1,
-  "session": 124914,
-  "range_high": 3559.6,
-  "range_low": 3558.8,
-  "day_atr": 1.6285714285713115,
-  "session_ema": 3558.179523820422,
+  "session": 124917,
+  "range_high": 3556.6,
+  "range_low": 3556.3,
+  "day_atr": 0.26428571428563635,
+  "session_ema": 3557.8303433186034,
   "range_ok": true,
   "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3555.7,
-    3555.6,
-    3555.7
+    3556.3,
+    3556.4,
+    3556.4
   ]
 }
