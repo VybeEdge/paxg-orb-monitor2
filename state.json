@@ -1,6 +1,13 @@
 {
-  "last_bar_time": 1798759740,
-  "open_trade": null,
+  "last_bar_time": 1798775820,
+  "open_trade": {
+    "side": -1,
+    "entry": 3556.3,
+    "sl": 3557.5214285714287,
+    "tp": 3553.857142857143,
+    "entry_time": "2027-01-01T01:46:00Z",
+    "had_alert": false
+  },
   "tiers": {
     "100": {
       "balance": 102.12662990909018,
@@ -38,19 +45,19 @@
   "wins_with_alert": 36,
   "trades_without_alert": 193,
   "wins_without_alert": 62,
-  "day": "2026-12-31",
-  "trades_today": 3,
-  "session": 124913,
-  "range_high": 3559.1,
-  "range_low": 3555.7,
-  "day_atr": 5.920000000000106,
-  "session_ema": 3558.1526471417587,
+  "day": "2027-01-01",
+  "trades_today": 1,
+  "session": 124914,
+  "range_high": 3559.6,
+  "range_low": 3558.8,
+  "day_atr": 1.6285714285713115,
+  "session_ema": 3558.179523820422,
   "range_ok": true,
   "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3558.6,
-    3558.6,
-    3559.1
+    3555.7,
+    3555.6,
+    3555.7
   ]
 }
