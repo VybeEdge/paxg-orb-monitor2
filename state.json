@@ -1,63 +1,56 @@
 {
-  "last_bar_time": 1798878240,
-  "open_trade": {
-    "side": -1,
-    "entry": 3534.6,
-    "sl": 3536.6839285714286,
-    "tp": 3530.432142857143,
-    "entry_time": "2027-01-02T08:21:00Z",
-    "had_alert": true
-  },
+  "last_bar_time": 1798904340,
+  "open_trade": null,
   "tiers": {
     "100": {
-      "balance": 98.1024332054187,
+      "balance": 96.15019478463087,
       "peak": 135.0868391418392,
       "max_dd_pct": -32.668340145939574,
-      "trades": 293,
+      "trades": 295,
       "wins": 98,
-      "losses": 195
+      "losses": 197
     },
     "1000": {
-      "balance": 981.0243320541862,
+      "balance": 961.5019478463079,
       "peak": 1350.8683914183914,
       "max_dd_pct": -32.668340145939595,
-      "trades": 293,
+      "trades": 295,
       "wins": 98,
-      "losses": 195
+      "losses": 197
     },
     "10000": {
-      "balance": 9810.243320541882,
+      "balance": 9615.019478463098,
       "peak": 13508.683914183925,
       "max_dd_pct": -32.66834014593953,
-      "trades": 293,
+      "trades": 295,
       "wins": 98,
-      "losses": 195
+      "losses": 197
     }
   },
-  "alerts_total": 167,
-  "alerts_followed": 98,
+  "alerts_total": 168,
+  "alerts_followed": 99,
   "alerts_not_followed": 69,
-  "trades_total": 293,
+  "trades_total": 295,
   "trades_wins": 98,
-  "trades_losses": 195,
-  "sum_R": 1.0000000000012044,
-  "trades_with_alert": 97,
+  "trades_losses": 197,
+  "sum_R": -0.9999999999987956,
+  "trades_with_alert": 99,
   "wins_with_alert": 36,
   "trades_without_alert": 196,
   "wins_without_alert": 62,
   "day": "2027-01-02",
-  "trades_today": 2,
-  "session": 124922,
-  "range_high": 3536.2,
-  "range_low": 3534.8,
-  "day_atr": 2.778571428571435,
-  "session_ema": 3553.593122910344,
+  "trades_today": 3,
+  "session": 124923,
+  "range_high": 3537.7,
+  "range_low": 3536.3,
+  "day_atr": 1.749285714285796,
+  "session_ema": 3552.2942460009735,
   "range_ok": true,
   "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3535.1,
-    3535.1,
-    3535.1
+    3528.2,
+    3527.9,
+    3528.7
   ]
 }
